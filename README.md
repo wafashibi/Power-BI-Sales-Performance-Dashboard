@@ -1,2 +1,10 @@
-# Power-BI-Sales-Performance-Dashboard
-Interactive Sales Performance Dashboard built with Power BI using the Superstore dataset.
+PowerBI-Sales-Performance-Dashboard
+│
+├── README.md
+├── Sales Dashboard.pbix
+├── Dataset
+│   └── Superstore.xlsx
+└── Images
+    ├── Dashboard1.png
+    ├── Dashboard2.png
+    └── Dashboard3.png
